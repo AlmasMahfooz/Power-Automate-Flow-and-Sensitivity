@@ -1,5 +1,5 @@
 # Power-Automate-Flow-and-Sensitivity
-Trying to set email and setting sensitivity label for email, but no luck
+Trying to set sensitivity label for email with attachment, but no luck
 
 
 ![Uploading image.png…](https://github.com/AlmasMahfooz/Power-Automate-Flow-and-Sensitivity/blob/main/flow%20-%20sensitivity.png)
